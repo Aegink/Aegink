@@ -7,6 +7,7 @@
 - 专注 **AI Agent / 阅读器 / 开发者工具**
 - 常用语言：**TypeScript · Go · Rust · Swift · Python**
 - 代表项目：**dsh-channel-qq** · **qqhru-helper** · **rsl** · **aegent** · **agenticore**
+- 持续更新 AI Agent、阅读器与效率工具
 
 <p align="center">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-6366f1?style=flat&amp;logo=typescript&amp;logoColor=white" />
